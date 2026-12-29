@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Pay Comparison Pipeline",
+    "repo": "",
+    "status": "planned",
+    "category": ["Data Engineering", "Analysis"],
+    "tags": ["Airflow", "Spark", "SQL Server", "Docker Compose", "SFTP"],
+    "problem": "Compare what employees were paid against award entitlements across payroll systems.",
+    "approach": "Airflow-orchestrated Spark jobs load rosters, timesheets and pay data over SFTP into SQL Server and flag exceptions by cause.",
+    "outcome": "Re-creation using synthetic data; the original surfaced $30–50K pay differences per pay cycle."
+  },
+  {
+    "title": "Event-Driven Time Clock Integration",
+    "repo": "",
+    "status": "planned",
+    "category": ["Integration"],
+    "tags": ["Webhooks", "REST", "OAuth 2.0", "Python"],
+    "problem": "Sync employee data to devices on a schedule and receive clock events in real time.",
+    "approach": "Scheduled sync plus a webhook subscription receiver with retry handling and idempotent processing.",
+    "outcome": "Reference implementation with synthetic data and a mock device API."
+  },
+  {
+    "title": "SFTP File Ingestion Framework",
+    "repo": "",
+    "status": "planned",
+    "category": ["Data Engineering", "Integration"],
+    "tags": ["Python", "SFTP", "T-SQL", "Audit logging"],
+    "problem": "Replace bespoke per-customer interfaces with one standard, audited ingestion path.",
+    "approach": "Metadata-driven file-format definitions, validation, load, and an audit log of every run.",
+    "outcome": "Generic, config-driven loader demonstrating the pattern."
+  },
+  {
+    "title": "Integration Specification Template",
+    "repo": "",
+    "status": "planned",
+    "category": ["Analysis", "Integration"],
+    "tags": ["Field mapping", "Error handling", "Markdown"],
+    "problem": "Vendors need specs they can build from without further questions.",
+    "approach": "Template and worked example covering triggers, formats, field-level mapping, transformation rules, volumes and exception scenarios.",
+    "outcome": "Reusable, redacted sample specification."
+  },
+  {
+    "title": "LLM-Assisted Data Validation",
+    "repo": "",
+    "status": "planned",
+    "category": ["AI", "Data Engineering"],
+    "tags": ["Claude", "Python", "Data quality"],
+    "problem": "Explain data-quality exceptions and suggest likely root causes faster.",
+    "approach": "Rule-based checks produce exceptions; an LLM summarises patterns and proposes causes for analyst review.",
+    "outcome": "Proof of concept on synthetic data."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "title": "NSW Open Data ELT Lakehouse",
+    "repo": "",
+    "status": "planned",
+    "tags": ["Airflow", "Spark", "dbt", "Postgres", "Docker Compose", "Data quality"],
+    "summary": "End-to-end ELT pipeline that ingests public NSW datasets (e.g. weather, transport, census) on a schedule, models them into bronze/silver/gold layers, and publishes a dashboard-ready mart.",
+    "highlights": ["Incremental loads with idempotent re-runs", "Automated data-quality tests and run audit log", "One-command local stack via Docker Compose"]
+  },
+  {
+    "title": "AI-Ready Document Ingestion (RAG) Pipeline",
+    "repo": "",
+    "status": "planned",
+    "tags": ["Python", "Airflow", "Embeddings", "Vector store", "Claude API"],
+    "summary": "Pipeline that pulls documents from file shares and APIs, cleans and chunks them, generates embeddings, and loads a vector store, with lineage and an evaluation set to measure answer quality.",
+    "highlights": ["Source-to-chunk lineage for every record", "Scheduled refresh and change detection", "Retrieval evaluation with a small gold set"]
+  }
+]

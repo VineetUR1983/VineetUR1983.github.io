@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Logs and test output
+*.log
+npm-debug.log*
+coverage/
+
+# Secrets and local config
+.env
+.env.*
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Temp and backup files
+*.tmp
+*.bak
+tmp/
+
+# Personal documents (resume must not be published)
+*.pdf
+*.docx
