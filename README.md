@@ -30,12 +30,3 @@ npm install
 npm test
 ```
 28 tests (Node's built-in runner + jsdom): data schema and privacy checks, HTML structure, rendering, project filters, GitHub API enrichment and offline fallback, XSS escaping, and the theme toggle.
-
-## Release workflow
-- `main` is production: whatever is on it is what the public sees. Do not commit to it directly.
-- Make changes on a branch: `git switch -c feature/my-change`.
-- Check locally: `npm test`, then preview with `python -m http.server 8000`.
-- Push the branch and open a Pull Request. CI (`.github/workflows/ci.yml`) runs the tests; merging is blocked until they pass.
-- Merging to `main` runs the tests again, then deploys to GitHub Pages (`.github/workflows/deploy.yml`). If tests fail, the previous version stays live.
-- Tag releases: `git tag v1.1.0 && git push --tags`, and add a line to `CHANGELOG.md`.
-- Roll back: `git revert -m 1 <merge-commit>` on a branch and merge that PR.
